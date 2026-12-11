@@ -1,0 +1,233 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Madison Fleurs — Floral Design &amp; Events, Brooklyn</title>
+<meta name="description" content="Madison Fleurs Floral Design & Events — luxury wrapped bouquets, red rose boxes and event & wedding styling at 1497 Myrtle Ave, Brooklyn, NY.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://images.unsplash.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:auto}body{font-family:Inter,Helvetica,Arial,sans-serif;background:#fff;color:#0a0a0a;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit;text-decoration:none}img{display:block;width:100%;height:100%;object-fit:cover}
+::selection{background:#9b7ede;color:#fff}
+/* nav — Plantica pill row */
+header{position:fixed;inset:0 0 auto;z-index:50;display:flex;justify-content:space-between;align-items:center;padding:22px 3vw;mix-blend-mode:difference;color:#fff}
+.logo{font-size:22px;letter-spacing:.18em;font-weight:500}
+nav{display:flex;gap:6px;align-items:center;flex-wrap:wrap;justify-content:flex-end}
+nav a{border:1px solid #fff;border-radius:999px;padding:8px 18px;font-size:13px;letter-spacing:.04em;text-transform:uppercase;transition:.35s}
+nav a:hover{background:#fff;color:#000}
+nav .gap{width:26px}.lang{font-size:12px;margin-left:14px}.lang b{border-bottom:1px solid #fff;font-weight:500}
+#menuBtn{display:none;background:#fff;color:#000;border:0;border-radius:999px;padding:10px 26px;font:500 13px Inter;letter-spacing:.05em;cursor:pointer}
+/* hero */
+.hero{padding:24vh 3vw 0}
+.hero h1{font-size:clamp(52px,9.2vw,176px);line-height:.98;letter-spacing:-.045em;font-weight:600}
+.hero h1 .line{display:block;overflow:hidden}.hero h1 .line span{display:inline-block;transform:translateY(110%)}
+.hero-sub{display:flex;justify-content:space-between;gap:24px;margin:44px 0 9vh;flex-wrap:wrap}
+.hero-sub p{font-size:17px;line-height:1.45;font-weight:500;max-width:340px}
+.hero-sub .open{font-size:13px;text-transform:uppercase;letter-spacing:.06em;text-align:right;line-height:1.9}
+.hero-sub .open i{display:inline-block;width:8px;height:8px;border-radius:50%;background:#9b7ede;margin-right:8px}
+/* staggered strip bleeding edges */
+.strip{display:flex;gap:2vw;align-items:flex-start;margin:0 -3vw}
+.strip figure{border-radius:6px;overflow:hidden;flex:1}
+.strip figure:nth-child(1){height:34vw;margin-top:0}.strip figure:nth-child(2){height:26vw;margin-top:7vw}
+.strip figure:nth-child(3){height:20vw;margin-top:13vw}.strip figure:nth-child(4){height:32vw;margin-top:1vw}
+.strip figure:nth-child(5){height:27vw;margin-top:8vw}
+.strip img{transform:scale(1.15)}
+/* sections */
+section{padding:16vh 3vw 0}
+.big{text-align:center;font-size:clamp(48px,7.5vw,132px);letter-spacing:-.04em;font-weight:600;line-height:1;text-transform:uppercase}
+.tabs{display:flex;justify-content:center;gap:34px;margin:44px 0 12vh;flex-wrap:wrap}
+.tabs button{background:none;border:0;font:500 16px Inter;letter-spacing:.03em;text-transform:uppercase;cursor:pointer;padding:6px 2px;opacity:.45;transition:.3s}
+.tabs button.on,.tabs button:hover{opacity:1}
+.kicker{font-size:15px;font-weight:600;margin-bottom:34px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:64px 2vw}
+.card{cursor:pointer}.card .ph{border-radius:6px;overflow:hidden;aspect-ratio:1.35}
+.card img{transition:transform 1s cubic-bezier(.2,.7,.2,1)}.card:hover img{transform:scale(1.06)}
+.card h3{font-size:17px;font-weight:600;margin:24px 0 12px;letter-spacing:-.01em}
+.tags{font-size:13px;text-transform:uppercase;letter-spacing:.05em;display:flex;gap:22px;flex-wrap:wrap}
+.tags i{width:8px;height:8px;border-radius:50%;background:#9b7ede;display:inline-block;margin-right:8px}
+.card.hide{display:none}
+/* scattered events (PATTERNS rhythm) */
+.scatter{position:relative;min-height:118vh;margin-top:6vh}
+.scatter .big{position:absolute;top:38%;left:0;right:0;z-index:2;pointer-events:none}
+.scatter figure{position:absolute;border-radius:6px;overflow:hidden}
+.scatter .s1{width:21vw;height:21vw;left:0;top:0}.scatter .s2{width:16vw;height:16vw;right:0;top:14%}
+.scatter .s3{width:15vw;height:19vw;left:43%;top:26%}.scatter .s4{width:9vw;height:9vw;left:32%;top:66%}
+.scatter .s5{width:20vw;height:20vw;right:3%;top:64%}.scatter .s6{width:14vw;height:18vw;left:-3vw;top:72%}
+.scatter .note{position:absolute;left:50%;transform:translateX(-50%);bottom:2%;width:min(560px,86vw);text-align:center;font-size:15px;line-height:1.55;font-weight:500}
+/* statement */
+.statement{padding:22vh 6vw;text-align:center}
+.statement p{font-size:clamp(24px,3.4vw,52px);font-weight:600;letter-spacing:.14em;line-height:1.5}
+.statement p span{opacity:.12;transition:opacity .4s}
+/* gallery rows */
+.rows{border-top:1px solid #e5e5e5}
+.row{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:26px 0;border-bottom:1px solid #e5e5e5;cursor:pointer;position:relative}
+.row h3{font-size:clamp(22px,3vw,42px);letter-spacing:-.03em;font-weight:600;transition:transform .45s cubic-bezier(.2,.7,.2,1)}
+.row:hover h3{transform:translateX(18px)}
+.row .thumb{width:150px;height:96px;border-radius:6px;overflow:hidden;flex:none}
+.row small{text-transform:uppercase;letter-spacing:.06em;font-size:12px}
+/* about + order */
+.about{display:grid;grid-template-columns:1.2fr 1fr;gap:5vw;align-items:start}
+.about h2{font-size:clamp(34px,4.6vw,72px);letter-spacing:-.04em;line-height:1.04;font-weight:600}
+.about p{font-size:17px;line-height:1.65;margin-top:26px;max-width:520px}
+.about figure{border-radius:6px;overflow:hidden;height:34vw}
+.order{display:grid;grid-template-columns:1fr 1.1fr;gap:6vw;padding-bottom:16vh}
+.order h2{font-size:clamp(40px,6vw,96px);letter-spacing:-.045em;line-height:.98;font-weight:600;text-transform:uppercase}
+.addr{margin-top:40px;font-size:17px;line-height:1.7;font-weight:500}
+form{display:grid;gap:0}
+label{font-size:12px;text-transform:uppercase;letter-spacing:.07em;margin:26px 0 8px}
+input,select,textarea{font:400 17px Inter;border:0;border-bottom:1px solid #111;padding:10px 2px;background:none;border-radius:0;width:100%}
+input:focus,select:focus,textarea:focus{outline:none;border-bottom:2px solid #9b7ede}
+.submit{margin-top:40px;background:#0a0a0a;color:#fff;border:0;border-radius:999px;padding:18px 44px;font:500 14px Inter;letter-spacing:.06em;text-transform:uppercase;cursor:pointer;justify-self:start;transition:.35s}
+.submit:hover{background:#9b7ede}
+#done{display:none;margin-top:28px;font-weight:600;line-height:1.6}
+footer{padding:8vh 3vw 34px;border-top:1px solid #e5e5e5}
+footer .foot-word{font-size:clamp(44px,10.4vw,196px);letter-spacing:-.05em;font-weight:600;line-height:.95;white-space:nowrap}
+.foot-meta{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap;margin-top:44px;font-size:13px;text-transform:uppercase;letter-spacing:.05em}
+.foot-meta a{border:1px solid #111;border-radius:999px;padding:8px 18px}
+.foot-meta a:hover{background:#111;color:#fff}
+.reveal{opacity:0;transform:translateY(46px)}
+@media(max-width:820px){
+ nav{display:none;position:absolute;top:72px;right:3vw;flex-direction:column;align-items:stretch;background:#000;padding:14px;border-radius:18px}
+ nav.open{display:flex}#menuBtn{display:block}.lang{display:none}
+ .hero{padding-top:17vh}.hero h1{font-size:15.5vw}
+ .strip{gap:10px}.strip figure:nth-child(3){display:none}
+ .strip figure{height:52vw!important}.strip figure:nth-child(2){margin-top:10vw}.strip figure:nth-child(5){margin-top:12vw}
+ .grid{grid-template-columns:1fr;gap:48px}.tabs{gap:18px}.tabs button{font-size:13px}
+ .scatter{min-height:86vh}.scatter .s1{width:38vw;height:38vw}.scatter .s2{width:32vw;height:32vw;top:20%}
+ .scatter .s3{width:34vw;height:42vw;left:33%;top:30%}.scatter .s4{display:none}
+ .scatter .s5{width:40vw;height:40vw;top:auto;bottom:12%}.scatter .s6{display:none}
+ .scatter .note{bottom:0}
+ .about,.order{grid-template-columns:1fr}.about figure{height:74vw}
+ .row .thumb{width:96px;height:70px}.row small{display:none}
+ footer .foot-word{white-space:normal}
+}
+</style></head><body>
+<header><a class="logo" href="#top">madison fleurs</a>
+<button id="menuBtn" aria-label="Menu">MENU</button>
+<nav id="nav">
+<a href="#collections">Bouquets</a><a href="#collections">Rose Boxes</a><a href="#events">Events</a><a href="#gallery">Gallery</a>
+<span class="gap"></span><a href="#about">About</a><a href="#order">Order</a><span class="lang">NY <b>EN</b></span>
+</nav></header>
+
+<main id="top">
+<div class="hero">
+<h1><span class="line"><span>Madison Fleurs is a</span></span><span class="line"><span>floral design studio</span></span></h1>
+<div class="hero-sub">
+<p>Luxury wrapped bouquets, red rose boxes, and event &amp; wedding styling — now open in Brooklyn.</p>
+<p class="open"><i></i>Grand opening — 7 Dec 2026<br>1497 Myrtle Ave, Brooklyn, NY</p>
+</div>
+<div class="strip">
+<figure><img alt="Red roses close up" src="https://images.unsplash.com/photo-1518895949257-7621c3c786d7?w=800&q=80&auto=format&fit=crop"></figure>
+<figure><img alt="Soft pink bloom" src="https://images.unsplash.com/photo-1520763185298-1b434c919102?w=800&q=80&auto=format&fit=crop"></figure>
+<figure><img alt="Seasonal flowers" src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?w=800&q=80&auto=format&fit=crop"></figure>
+<figure><img alt="Luxury bouquet" src="https://images.unsplash.com/photo-1561181286-d3fee7d55364?w=900&q=80&auto=format&fit=crop"></figure>
+<figure><img alt="Green buds" src="https://images.unsplash.com/photo-1465146344425-f00d5f5c8f07?w=800&q=80&auto=format&fit=crop"></figure>
+</div></div>
+
+<section id="collections">
+<h2 class="big reveal">Collections</h2>
+<div class="tabs" role="tablist">
+<button class="on" data-f="all">All</button><button data-f="bouquet">Bouquets</button><button data-f="box">Rose Boxes</button><button data-f="event">Events</button>
+</div>
+<p class="kicker">Recent work &amp; signatures</p>
+<div class="grid" id="grid"></div>
+</section>
+
+<section id="events">
+<div class="scatter">
+<figure class="s1" data-speed="-8"><img alt="White blooms" src="https://images.unsplash.com/photo-1457089328109-e5d9bd499191?w=800&q=80&auto=format&fit=crop"></figure>
+<figure class="s2" data-speed="10"><img alt="Golden flowers" src="https://images.unsplash.com/photo-1470509037663-253afd7f0f51?w=700&q=80&auto=format&fit=crop"></figure>
+<figure class="s3" data-speed="-5"><img alt="Single stem" src="https://images.unsplash.com/photo-1496062031456-07b8f162a322?w=700&q=80&auto=format&fit=crop"></figure>
+<h2 class="big">Events</h2>
+<figure class="s4" data-speed="12"><img alt="Blue hydrangea tones" src="https://images.unsplash.com/photo-1508610048659-a06b669e3321?w=500&q=80&auto=format&fit=crop"></figure>
+<figure class="s5" data-speed="-10"><img alt="Wedding table styling" src="https://images.unsplash.com/photo-1519225421980-715cb0215aed?w=800&q=80&auto=format&fit=crop"></figure>
+<figure class="s6" data-speed="7"><img alt="Purple blooms" src="https://images.unsplash.com/photo-1526047932273-341f2a7631f9?w=700&q=80&auto=format&fit=crop"></figure>
+<p class="note">Weddings and events, styled stem by stem — bouquets, tables and rooms composed as one picture, from first sketch to the day itself.</p>
+</div>
+</section>
+
+<div class="statement"><p id="statement">Flowers for the moments that matter</p></div>
+
+<section id="gallery" style="padding-top:0">
+<p class="kicker">Pickup — occasions</p>
+<div class="rows" id="rows"></div>
+</section>
+
+<section id="about"><div class="about">
+<div><h2 class="reveal">A new flower studio on Myrtle Ave.</h2>
+<p>Madison Fleurs Floral Design &amp; Events opened its doors on 7 December 2026 at 1497 Myrtle Ave, Brooklyn. The studio is built around three things done properly: luxury wrapped bouquets, signature red rose boxes, and floral styling for weddings and events.</p>
+<p>Every arrangement is composed to order — tell us the occasion, the colours you love, and the feeling you want in the room, and we will build the flowers around it.</p></div>
+<figure class="reveal"><img alt="Florist arranging blooms" src="https://images.unsplash.com/photo-1454262041357-5d96f50a2f27?w=1000&q=80&auto=format&fit=crop"></figure>
+</div></section>
+
+<section id="order"><div class="order">
+<div><h2 class="reveal">Order &amp;<br>Enquire</h2>
+<p class="addr">Madison Fleurs Floral Design &amp; Events<br>1497 Myrtle Ave<br>Brooklyn, NY</p>
+<p class="addr" style="font-weight:400">Send an enquiry with your occasion and date, and the studio will come back to you to confirm the details.</p></div>
+<form id="form">
+<label for="name">Your name</label><input id="name" required autocomplete="name" placeholder="Full name">
+<label for="contact">Email or phone</label><input id="contact" required placeholder="How should we reach you?">
+<label for="type">I'm enquiring about</label>
+<select id="type"><option>Luxury wrapped bouquet</option><option>Red rose box</option><option>Wedding styling</option><option>Event styling</option><option>Something else</option></select>
+<label for="date">Date needed</label><input id="date" type="date">
+<label for="msg">Tell us about it</label><textarea id="msg" rows="4" placeholder="Occasion, colours, venue, anything that matters…"></textarea>
+<button class="submit" type="submit">Send enquiry →</button>
+<p id="done" role="status"></p>
+</form>
+</div></section>
+</main>
+
+<footer>
+<div class="foot-word">madison fleurs</div>
+<div class="foot-meta"><span>1497 Myrtle Ave, Brooklyn, NY</span><span>Floral Design &amp; Events — est. 2026</span><a href="#order">Order</a><a href="#top">Back to top ↑</a></div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.14/dist/lenis.min.js"></script>
+<script>
+const U=id=>`https://images.unsplash.com/photo-${id}?w=900&q=80&auto=format&fit=crop`;
+const cards=[
+["Signature Wrapped Bouquet","bouquet","1561181286-d3fee7d55364",["Bouquet","Gift"]],
+["The Red Rose Box","box","1518895949257-7621c3c786d7",["Rose Box","Signature"]],
+["Wedding Styling","event","1519225421980-715cb0215aed",["Wedding","Event"]],
+["Seasonal Hand-Tied","bouquet","1490750967868-88aa4486c946",["Bouquet","Seasonal"]],
+["Roses, Boxed &amp; Ribboned","box","1487530811176-3780de880c2d",["Rose Box","Gift"]],
+["Events &amp; Installations","event","1465495976277-4387d4b0b4c6",["Event","Styling"]]];
+document.getElementById('grid').innerHTML=cards.map(c=>`<article class="card reveal" data-cat="${c[1]}" tabindex="0"><div class="ph"><img loading="lazy" alt="${c[0]}" src="${U(c[2])}"></div><h3>${c[0]}</h3><div class="tags">${c[3].map(t=>`<span><i></i>${t}</span>`).join('')}</div></article>`).join('');
+const rows=[["Birthdays","Wrapped bouquets","1520763185298-1b434c919102"],["Anniversaries","Red rose boxes","1518895949257-7621c3c786d7"],["Weddings","Full styling","1469259943454-aa100abba749"],["Just because","Seasonal stems","1457089328109-e5d9bd499191"],["Corporate &amp; events","Rooms &amp; tables","1519225421980-715cb0215aed"]];
+document.getElementById('rows').innerHTML=rows.map(r=>`<div class="row" data-type="${r[0]}" tabindex="0"><h3>${r[0]}</h3><small>${r[1]}</small><div class="thumb"><img loading="lazy" alt="${r[0]}" src="${U(r[2])}"></div></div>`).join('');
+// filter tabs
+document.querySelectorAll('.tabs button').forEach(b=>b.onclick=()=>{
+ document.querySelectorAll('.tabs button').forEach(x=>x.classList.remove('on'));b.classList.add('on');
+ document.querySelectorAll('.card').forEach(c=>c.classList.toggle('hide',b.dataset.f!=='all'&&c.dataset.cat!==b.dataset.f));
+ if(window.ScrollTrigger)ScrollTrigger.refresh();});
+// card / row click -> order form prefilled
+const go=t=>{const s=document.getElementById('type');
+ s.selectedIndex=t.includes('Rose')||t.includes('Annivers')?1:t.includes('Wedding')?2:t.includes('Event')||t.includes('Corporate')?3:0;
+ document.getElementById('order').scrollIntoView({behavior:'smooth'});};
+document.querySelectorAll('.card').forEach(c=>{c.onclick=()=>go(c.querySelector('h3').textContent);c.onkeydown=e=>{if(e.key==='Enter')c.onclick()}});
+document.querySelectorAll('.row').forEach(r=>{r.onclick=()=>go(r.dataset.type);r.onkeydown=e=>{if(e.key==='Enter')r.onclick()}});
+document.getElementById('menuBtn').onclick=()=>document.getElementById('nav').classList.toggle('open');
+document.querySelectorAll('#nav a').forEach(a=>a.onclick=()=>document.getElementById('nav').classList.remove('open'));
+document.getElementById('form').onsubmit=e=>{e.preventDefault();
+ const n=document.getElementById('name').value.trim(),t=document.getElementById('type').value;
+ const d=document.getElementById('done');d.style.display='block';
+ d.textContent=`Thank you${n?', '+n:''} — your ${t.toLowerCase()} enquiry is noted. The studio at 1497 Myrtle Ave will be in touch to confirm. (Sample site — no message was sent.)`;};
+// statement letters
+const st=document.getElementById('statement');
+st.innerHTML=st.textContent.split(' ').map(w=>`<span>${w}</span>`).join(' ');
+// motion: Lenis + GSAP (Plantica-style smooth scroll, parallax, reveals)
+try{
+ gsap.registerPlugin(ScrollTrigger);
+ const lenis=new Lenis({lerp:.09});
+ lenis.on('scroll',ScrollTrigger.update);
+ gsap.ticker.add(t=>lenis.raf(t*1000));gsap.ticker.lagSmoothing(0);
+ document.querySelectorAll('a[href^="#"]').forEach(a=>a.addEventListener('click',e=>{const el=document.querySelector(a.getAttribute('href'));if(el){e.preventDefault();lenis.scrollTo(el,{offset:0,duration:1.4})}}));
+ gsap.to('.hero h1 .line span',{y:0,duration:1.25,stagger:.14,ease:'power4.out',delay:.15});
+ gsap.utils.toArray('.strip figure').forEach((f,i)=>gsap.fromTo(f,{y:90+i*22,opacity:0},{y:0,opacity:1,duration:1.2,delay:.35+i*.1,ease:'power3.out'}));
+ gsap.utils.toArray('.strip img').forEach((im,i)=>gsap.to(im,{yPercent:i%2?7:-7,ease:'none',scrollTrigger:{trigger:'.strip',start:'top bottom',end:'bottom top',scrub:true}}));
+ gsap.utils.toArray('.reveal').forEach(el=>gsap.to(el,{opacity:1,y:0,duration:1.05,ease:'power3.out',scrollTrigger:{trigger:el,start:'top 88%'}}));
+ gsap.utils.toArray('.scatter figure').forEach(f=>gsap.to(f,{yPercent:+f.dataset.speed,ease:'none',scrollTrigger:{trigger:'.scatter',start:'top bottom',end:'bottom top',scrub:true}}));
+ gsap.to('#statement span',{opacity:1,stagger:.25,ease:'none',scrollTrigger:{trigger:'.statement',start:'top 78%',end:'center center',scrub:true}});
+}catch(e){document.querySelectorAll('.reveal,.hero h1 .line span').forEach(el=>{el.style.opacity=1;el.style.transform='none'});
+ document.querySelectorAll('#statement span').forEach(el=>el.style.opacity=1);}
+</script></body></html>
